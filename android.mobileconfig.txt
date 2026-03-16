@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.webClip.managed</string>
+
+            <key>PayloadIdentifier</key>
+            <string>com.android.simulation</string>
+
+            <key>PayloadUUID</key>
+            <string>12345678-1234-1234-1234-123456789000</string>
+
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <key>Label</key>
+            <string>Android Web</string>
+
+            <key>URL</key>
+            <string>https://www.google.com</string>
+
+            <key>FullScreen</key>
+            <true/>
+        </dict>
+    </array>
+
+    <key>PayloadDisplayName</key>
+    <string>Android Simulation</string>
+
+    <key>PayloadIdentifier</key>
+    <string>com.profile.android</string>
+
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+
+    <key>PayloadType</key>
+    <string>Configuration</string>
+
+    <key>PayloadUUID</key>
+    <string>98765432-4321-4321-4321-987654321000</string>
+
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
